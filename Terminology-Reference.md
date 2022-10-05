@@ -36,7 +36,7 @@
 - `_site_` - A list of websites to query
 - `_fantasy-setting_` - A list of fantasy location settings
 - `_fantasy-creature_` - A list of fantasy creatures
-- `_gen-modififer_` - A list of general modifiers adopted from [Weird Wonderful AI Art](https://weirdwonderfulai.art/)
+- `_gen-modifier_` - A list of general modifiers adopted from [Weird Wonderful AI Art](https://weirdwonderfulai.art/)
 - `_neg-weight_` - A list of negative weight ideas
 - `_punk_` - A list of punk modifier (eg. cyberpunk)
 - `_pop-culture_` - A list of popular culture movies, shows, etc
@@ -84,7 +84,7 @@
 - `_gender-ext_` - A extended list of gender types
 - `_hair_` - A list of hair types
 - `_nationality_` - A list of nationalities
-- `_occputation_` A list of occupation types
+- `_occupation_` A list of occupation types
 - `_skin-color_` - A list of skin tones
 - `_identity-young_` A list of young identifiers
 - `_identity-adult_` A list of adult identifiers
